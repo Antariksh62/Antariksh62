@@ -1,10 +1,8 @@
-# Hi <span>👋</span>, I'm Antariksh!
+### Hi 👋, I'm Antariksh!
 
-### A passionate Full Stack Developer from Pune 🇮🇳
+#### 🚀 Full Stack Developer Intern at **Sevetu** *(Backend • TypeScript • MERN Stack)*
+#### Computer Engineering Student at PICT, Pune (Class of 2028)*
 
-<p>
-  <i>Computer Engineering Student at PICT (Class of 2028)</i>
-</p>
 
 <br>
 
